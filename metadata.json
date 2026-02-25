@@ -1,0 +1,8 @@
+{
+  "name": "Secure Video Vault",
+  "description": "AES-256 encrypted storage for private videos with Material 3 design and PIN protection.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

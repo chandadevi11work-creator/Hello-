@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Vault</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Roboto', 'sans-serif'],
+            },
+            colors: {
+              m3: {
+                surface: '#1b1b1f',
+                onSurface: '#e3e2e6',
+                primary: '#d0bcff',
+                onPrimary: '#381e72',
+                secondary: '#ccc2dc',
+                tertiary: '#efb8c8',
+                error: '#f2b8b5',
+                outline: '#938f99',
+                container: '#313033'
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+        body {
+            background-color: #1b1b1f;
+            color: #e3e2e6;
+            font-family: 'Roboto', sans-serif;
+            overflow-x: hidden;
+        }
+        @keyframes md_fade_in {
+            from { opacity: 0; transform: scale(0.95); }
+            to { opacity: 1; transform: scale(1); }
+        }
+        .animate-md {
+            animation: md_fade_in 0.2s cubic-bezier(0, 0, 0.2, 1) forwards;
+        }
+        .ripple {
+          position: relative;
+          overflow: hidden;
+        }
+        /* Custom scrollbar for Android look */
+        ::-webkit-scrollbar { width: 4px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #44474f; border-radius: 10px; }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
